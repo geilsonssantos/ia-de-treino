@@ -1,5 +1,4 @@
 {
-  // Visit https://aka.ms/tsconfig to read more about this file
   "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
     "module": "nodenext",
@@ -9,6 +8,5 @@
     "strict": true,
     "outDir": "./dist"
   },
-
   "include": ["src"]
 }

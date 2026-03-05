@@ -1,2 +1,2 @@
-console.log("Servidor rodando");
+console.log("Hello World");
 export {};
